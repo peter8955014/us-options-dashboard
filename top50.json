@@ -16,9 +16,9 @@
       "delta": -0.18,
       "iv": 30,
       "rocPct": 0.93,
-      "annYield": 12.1,
+      "annYield": 12.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 360.0,
@@ -26,14 +26,14 @@
       "delta": 0.19,
       "iv": 25,
       "rocPct": 0.59,
-      "annYield": 7.7,
+      "annYield": 8.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 27,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 26,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 1
   },
   {
@@ -43,7 +43,7 @@
     "mcap": "3.46T",
     "price": 281.25,
     "pe": 14.7,
-    "iv": 35,
+    "iv": 36,
     "ivLow": 17,
     "ivHigh": 60,
     "ivSource": "Option Chain",
@@ -51,26 +51,26 @@
       "strike": 260.0,
       "prem": 3.4,
       "delta": -0.19,
-      "iv": 36,
+      "iv": 37,
       "rocPct": 1.31,
-      "annYield": 17.0,
+      "annYield": 17.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 305.0,
       "prem": 2.95,
       "delta": 0.22,
-      "iv": 34,
+      "iv": 35,
       "rocPct": 1.05,
-      "annYield": 13.7,
+      "annYield": 14.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-03",
-    "daysToEarnings": 33,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 32,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 2
   },
   {
@@ -80,7 +80,7 @@
     "mcap": "3.40T",
     "price": 457.31,
     "pe": 23.9,
-    "iv": 44,
+    "iv": 45,
     "ivLow": 14,
     "ivHigh": 58,
     "ivSource": "Option Chain",
@@ -88,26 +88,26 @@
       "strike": 415.0,
       "prem": 6.67,
       "delta": -0.19,
-      "iv": 45,
+      "iv": 46,
       "rocPct": 1.61,
-      "annYield": 21.0,
+      "annYield": 21.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 510.0,
       "prem": 4.8,
       "delta": 0.19,
-      "iv": 41,
+      "iv": 42,
       "rocPct": 1.05,
-      "annYield": 13.7,
+      "annYield": 14.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 26,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 25,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 3
   },
   {
@@ -127,24 +127,24 @@
       "delta": -0.19,
       "iv": 54,
       "rocPct": 2.02,
-      "annYield": 26.3,
+      "annYield": 27.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 155.0,
       "prem": 1.71,
       "delta": 0.18,
-      "iv": 50,
+      "iv": 51,
       "rocPct": 1.27,
-      "annYield": 16.5,
+      "annYield": 17.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-24",
-    "daysToEarnings": 54,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 53,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 4
   },
   {
@@ -154,7 +154,7 @@
     "mcap": "2.92T",
     "price": 270.02,
     "pe": 21.8,
-    "iv": 32,
+    "iv": 33,
     "ivLow": 17,
     "ivHigh": 61,
     "ivSource": "Option Chain",
@@ -162,11 +162,11 @@
       "strike": 250.0,
       "prem": 2.85,
       "delta": -0.18,
-      "iv": 34,
+      "iv": 35,
       "rocPct": 1.14,
-      "annYield": 14.9,
+      "annYield": 15.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 290.0,
@@ -174,14 +174,14 @@
       "delta": 0.22,
       "iv": 31,
       "rocPct": 0.97,
-      "annYield": 12.6,
+      "annYield": 13.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-04",
-    "daysToEarnings": 34,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 33,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 5
   },
   {
@@ -191,7 +191,7 @@
     "mcap": "1.85T",
     "price": 386.85,
     "pe": 41.6,
-    "iv": 45,
+    "iv": 46,
     "ivLow": 30,
     "ivHigh": 89,
     "ivSource": "Option Chain",
@@ -199,11 +199,11 @@
       "strike": 350.0,
       "prem": 5.95,
       "delta": -0.19,
-      "iv": 47,
+      "iv": 48,
       "rocPct": 1.7,
-      "annYield": 22.2,
+      "annYield": 23.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 430.0,
@@ -211,14 +211,14 @@
       "delta": 0.21,
       "iv": 43,
       "rocPct": 1.21,
-      "annYield": 15.8,
+      "annYield": 16.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-03-03",
-    "daysToEarnings": 61,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 60,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 6
   },
   {
@@ -228,7 +228,7 @@
     "mcap": "1.80T",
     "price": 703.13,
     "pe": 24.0,
-    "iv": 48,
+    "iv": 49,
     "ivLow": 18,
     "ivHigh": 60,
     "ivSource": "Option Chain",
@@ -236,26 +236,26 @@
       "strike": 635.0,
       "prem": 12.1,
       "delta": -0.2,
-      "iv": 49,
+      "iv": 50,
       "rocPct": 1.91,
-      "annYield": 24.8,
+      "annYield": 25.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 795.0,
       "prem": 9.05,
       "delta": 0.2,
-      "iv": 47,
+      "iv": 48,
       "rocPct": 1.29,
-      "annYield": 16.8,
+      "annYield": 17.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 26,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 25,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 7
   },
   {
@@ -264,7 +264,7 @@
     "category": "Top50",
     "mcap": "1.54T",
     "price": 389.99,
-    "pe": 428.6,
+    "pe": 433.3,
     "iv": 51,
     "ivLow": 29,
     "ivHigh": 78,
@@ -273,26 +273,26 @@
       "strike": 350.0,
       "prem": 7.42,
       "delta": -0.2,
-      "iv": 53,
+      "iv": 54,
       "rocPct": 2.12,
-      "annYield": 27.6,
+      "annYield": 28.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 445.0,
       "prem": 5.05,
       "delta": 0.19,
-      "iv": 49,
+      "iv": 50,
       "rocPct": 1.29,
-      "annYield": 16.9,
+      "annYield": 17.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 26,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 25,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 8
   },
   {
@@ -312,9 +312,9 @@
       "delta": -0.2,
       "iv": 19,
       "rocPct": 0.65,
-      "annYield": 8.4,
+      "annYield": 8.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 615.0,
@@ -322,14 +322,14 @@
       "delta": 0.18,
       "iv": 17,
       "rocPct": 0.33,
-      "annYield": 4.3,
+      "annYield": 4.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-03-01",
-    "daysToEarnings": 59,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 58,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 9
   },
   {
@@ -347,11 +347,11 @@
       "strike": 1225.0,
       "prem": 13.57,
       "delta": -0.2,
-      "iv": 39,
+      "iv": 40,
       "rocPct": 1.11,
-      "annYield": 14.4,
+      "annYield": 15.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 1460.0,
@@ -359,14 +359,14 @@
       "delta": 0.2,
       "iv": 38,
       "rocPct": 0.72,
-      "annYield": 9.4,
+      "annYield": 9.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-03",
-    "daysToEarnings": 33,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 32,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 10
   },
   {
@@ -377,33 +377,33 @@
     "price": 123.21,
     "pe": 47.0,
     "iv": 27,
-    "ivLow": 15,
+    "ivLow": 14,
     "ivHigh": 39,
     "ivSource": "Option Chain",
     "bestCsp": {
       "strike": 116.0,
       "prem": 0.67,
       "delta": -0.17,
-      "iv": 25,
+      "iv": 26,
       "rocPct": 0.58,
-      "annYield": 7.5,
+      "annYield": 7.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 132.0,
       "prem": 0.52,
       "delta": 0.17,
-      "iv": 24,
+      "iv": 25,
       "rocPct": 0.42,
-      "annYield": 5.5,
+      "annYield": 5.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-18",
-    "daysToEarnings": 48,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 47,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 11
   },
   {
@@ -413,7 +413,7 @@
     "mcap": "811B",
     "price": 305.29,
     "pe": 12.8,
-    "iv": 30,
+    "iv": 31,
     "ivLow": 13,
     "ivHigh": 34,
     "ivSource": "Option Chain",
@@ -423,24 +423,24 @@
       "delta": -0.2,
       "iv": 33,
       "rocPct": 1.15,
-      "annYield": 15.0,
+      "annYield": 15.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 325.0,
       "prem": 2.35,
-      "delta": 0.22,
+      "delta": 0.21,
       "iv": 26,
       "rocPct": 0.77,
-      "annYield": 10.0,
+      "annYield": 10.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-14",
-    "daysToEarnings": 13,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 12,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 12
   },
   {
@@ -449,8 +449,8 @@
     "category": "Top50",
     "mcap": "810B",
     "price": 434.24,
-    "pe": 34.9,
-    "iv": 29,
+    "pe": 35.2,
+    "iv": 30,
     "ivLow": 15,
     "ivHigh": 33,
     "ivSource": "Option Chain",
@@ -458,26 +458,26 @@
       "strike": 405.0,
       "prem": 3.3,
       "delta": -0.19,
-      "iv": 31,
+      "iv": 32,
       "rocPct": 0.81,
-      "annYield": 10.6,
+      "annYield": 11.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 465.0,
       "prem": 2.62,
       "delta": 0.2,
-      "iv": 27,
+      "iv": 28,
       "rocPct": 0.6,
-      "annYield": 7.9,
+      "annYield": 8.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 25,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 24,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 13
   },
   {
@@ -487,7 +487,7 @@
     "mcap": "772B",
     "price": 466.37,
     "pe": 99.7,
-    "iv": 61,
+    "iv": 62,
     "ivLow": 36,
     "ivHigh": 136,
     "ivSource": "Option Chain",
@@ -495,26 +495,26 @@
       "strike": 410.0,
       "prem": 10.52,
       "delta": -0.2,
-      "iv": 63,
+      "iv": 64,
       "rocPct": 2.57,
-      "annYield": 33.4,
+      "annYield": 34.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 540.0,
       "prem": 8.23,
       "delta": 0.21,
-      "iv": 58,
+      "iv": 59,
       "rocPct": 1.76,
-      "annYield": 23.0,
+      "annYield": 23.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-02",
-    "daysToEarnings": 32,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 31,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 14
   },
   {
@@ -524,7 +524,7 @@
     "mcap": "769B",
     "price": 680.03,
     "pe": 6.1,
-    "iv": 60,
+    "iv": 61,
     "ivLow": 44,
     "ivHigh": 139,
     "ivSource": "Option Chain",
@@ -532,26 +532,26 @@
       "strike": 600.0,
       "prem": 15.35,
       "delta": -0.2,
-      "iv": 62,
+      "iv": 63,
       "rocPct": 2.56,
-      "annYield": 33.3,
+      "annYield": 34.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 790.0,
       "prem": 11.65,
       "delta": 0.2,
-      "iv": 58,
+      "iv": 59,
       "rocPct": 1.71,
-      "annYield": 22.3,
+      "annYield": 23.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-03-24",
-    "daysToEarnings": 82,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 81,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 15
   },
   {
@@ -561,7 +561,7 @@
     "mcap": "668B",
     "price": 163.73,
     "pe": 16.8,
-    "iv": 30,
+    "iv": 31,
     "ivLow": 17,
     "ivHigh": 39,
     "ivSource": "Option Chain",
@@ -571,24 +571,24 @@
       "delta": -0.24,
       "iv": 32,
       "rocPct": 1.34,
-      "annYield": 17.5,
+      "annYield": 18.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 175.0,
       "prem": 1.2,
       "delta": 0.22,
-      "iv": 28,
+      "iv": 29,
       "rocPct": 0.73,
-      "annYield": 9.6,
+      "annYield": 9.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-29",
-    "daysToEarnings": 28,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 27,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 16
   },
   {
@@ -598,7 +598,7 @@
     "mcap": "619B",
     "price": 257.09,
     "pe": 39.0,
-    "iv": 28,
+    "iv": 29,
     "ivLow": 11,
     "ivHigh": 34,
     "ivSource": "Option Chain",
@@ -608,24 +608,24 @@
       "delta": -0.18,
       "iv": 30,
       "rocPct": 0.84,
-      "annYield": 11.0,
+      "annYield": 11.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 275.0,
       "prem": 1.73,
       "delta": 0.21,
-      "iv": 27,
+      "iv": 28,
       "rocPct": 0.67,
-      "annYield": 8.8,
+      "annYield": 9.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 25,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 24,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 17
   },
   {
@@ -643,11 +643,11 @@
       "strike": 615.0,
       "prem": 4.53,
       "delta": -0.19,
-      "iv": 34,
+      "iv": 35,
       "rocPct": 0.74,
-      "annYield": 9.6,
+      "annYield": 10.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 710.0,
@@ -655,14 +655,14 @@
       "delta": 0.2,
       "iv": 27,
       "rocPct": 0.65,
-      "annYield": 8.4,
+      "annYield": 8.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 27,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 26,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 18
   },
   {
@@ -672,7 +672,7 @@
     "mcap": "530B",
     "price": 134.31,
     "pe": 35.7,
-    "iv": 46,
+    "iv": 47,
     "ivLow": 6,
     "ivHigh": 61,
     "ivSource": "Option Chain",
@@ -680,26 +680,26 @@
       "strike": 121.0,
       "prem": 1.52,
       "delta": -0.18,
-      "iv": 46,
+      "iv": 47,
       "rocPct": 1.26,
-      "annYield": 16.4,
+      "annYield": 17.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 150.0,
       "prem": 1.02,
       "delta": 0.17,
-      "iv": 39,
+      "iv": 40,
       "rocPct": 0.76,
-      "annYield": 9.9,
+      "annYield": 10.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-10",
-    "daysToEarnings": 40,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 39,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 19
   },
   {
@@ -717,11 +717,11 @@
       "strike": 270.0,
       "prem": 2.7,
       "delta": -0.21,
-      "iv": 36,
+      "iv": 37,
       "rocPct": 1.0,
-      "annYield": 13.0,
+      "annYield": 13.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 310.0,
@@ -729,14 +729,14 @@
       "delta": 0.2,
       "iv": 25,
       "rocPct": 0.42,
-      "annYield": 5.5,
+      "annYield": 5.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-03",
-    "daysToEarnings": 33,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 32,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 20
   },
   {
@@ -745,8 +745,8 @@
     "category": "Top50",
     "mcap": "507B",
     "price": 210.54,
-    "pe": 145.2,
-    "iv": 47,
+    "pe": 138.5,
+    "iv": 48,
     "ivLow": 24,
     "ivHigh": 108,
     "ivSource": "Option Chain",
@@ -754,26 +754,26 @@
       "strike": 190.0,
       "prem": 3.62,
       "delta": -0.2,
-      "iv": 50,
+      "iv": 51,
       "rocPct": 1.91,
-      "annYield": 24.8,
+      "annYield": 25.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 235.0,
       "prem": 2.98,
       "delta": 0.22,
-      "iv": 46,
+      "iv": 47,
       "rocPct": 1.42,
-      "annYield": 18.5,
+      "annYield": 19.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-01",
-    "daysToEarnings": 31,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 30,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 21
   },
   {
@@ -782,7 +782,7 @@
     "category": "Top50",
     "mcap": "467B",
     "price": 1051.37,
-    "pe": 48.0,
+    "pe": 47.0,
     "iv": 24,
     "ivLow": 13,
     "ivHigh": 32,
@@ -793,24 +793,24 @@
       "delta": -0.21,
       "iv": 25,
       "rocPct": 0.68,
-      "annYield": 8.9,
+      "annYield": 9.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 1130.0,
       "prem": 4.25,
       "delta": 0.18,
-      "iv": 26,
+      "iv": 27,
       "rocPct": 0.4,
-      "annYield": 5.3,
+      "annYield": 5.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-03-04",
-    "daysToEarnings": 62,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 61,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 22
   },
   {
@@ -820,7 +820,7 @@
     "mcap": "422B",
     "price": 514.17,
     "pe": 902.1,
-    "iv": 53,
+    "iv": 54,
     "ivLow": 6,
     "ivHigh": 85,
     "ivSource": "Option Chain",
@@ -828,26 +828,26 @@
       "strike": 460.0,
       "prem": 9.95,
       "delta": -0.2,
-      "iv": 54,
+      "iv": 55,
       "rocPct": 2.16,
-      "annYield": 28.2,
+      "annYield": 29.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 590.0,
       "prem": 7.55,
-      "delta": 0.2,
-      "iv": 52,
+      "delta": 0.19,
+      "iv": 53,
       "rocPct": 1.47,
-      "annYield": 19.1,
+      "annYield": 19.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-16",
-    "daysToEarnings": 46,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 45,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 23
   },
   {
@@ -856,7 +856,7 @@
     "category": "Top50",
     "mcap": "421B",
     "price": 215.87,
-    "pe": 15.5,
+    "pe": 15.8,
     "iv": 32,
     "ivLow": 17,
     "ivHigh": 33,
@@ -865,26 +865,26 @@
       "strike": 200.0,
       "prem": 1.74,
       "delta": -0.19,
-      "iv": 34,
+      "iv": 35,
       "rocPct": 0.87,
-      "annYield": 11.3,
+      "annYield": 11.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 230.0,
       "prem": 1.64,
       "delta": 0.23,
-      "iv": 27,
+      "iv": 28,
       "rocPct": 0.76,
-      "annYield": 9.9,
+      "annYield": 10.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-29",
-    "daysToEarnings": 28,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 27,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 24
   },
   {
@@ -893,35 +893,35 @@
     "category": "Top50",
     "mcap": "401B",
     "price": 93.24,
-    "pe": 27.3,
+    "pe": 27.5,
     "iv": 20,
-    "ivLow": 12,
+    "ivLow": 11,
     "ivHigh": 32,
     "ivSource": "Option Chain",
     "bestCsp": {
       "strike": 89.0,
       "prem": 0.54,
-      "delta": -0.17,
+      "delta": -0.18,
       "iv": 20,
       "rocPct": 0.61,
-      "annYield": 7.9,
+      "annYield": 8.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 98.0,
       "prem": 0.46,
       "delta": 0.2,
-      "iv": 19,
+      "iv": 20,
       "rocPct": 0.49,
-      "annYield": 6.4,
+      "annYield": 6.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-09",
-    "daysToEarnings": 39,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 38,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 25
   },
   {
@@ -941,24 +941,24 @@
       "delta": -0.18,
       "iv": 26,
       "rocPct": 0.7,
-      "annYield": 9.1,
+      "annYield": 9.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 182.5,
       "prem": 0.76,
       "delta": 0.23,
-      "iv": 24,
+      "iv": 25,
       "rocPct": 0.44,
-      "annYield": 5.7,
+      "annYield": 6.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-22",
-    "daysToEarnings": 21,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 20,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 26
   },
   {
@@ -967,7 +967,7 @@
     "category": "Top50",
     "mcap": "352B",
     "price": 340.96,
-    "pe": 39.5,
+    "pe": 39.0,
     "iv": 41,
     "ivLow": 19,
     "ivHigh": 52,
@@ -976,26 +976,26 @@
       "strike": 310.0,
       "prem": 3.57,
       "delta": -0.18,
-      "iv": 41,
+      "iv": 42,
       "rocPct": 1.15,
-      "annYield": 15.0,
+      "annYield": 15.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 375.0,
       "prem": 3.25,
       "delta": 0.2,
-      "iv": 37,
+      "iv": 38,
       "rocPct": 0.95,
-      "annYield": 12.4,
+      "annYield": 12.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-21",
-    "daysToEarnings": 20,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 19,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 27
   },
   {
@@ -1005,7 +1005,7 @@
     "mcap": "349B",
     "price": 111.04,
     "pe": 18.9,
-    "iv": 54,
+    "iv": 55,
     "ivLow": 38,
     "ivHigh": 94,
     "ivSource": "Option Chain",
@@ -1013,26 +1013,26 @@
       "strike": 99.0,
       "prem": 2.42,
       "delta": -0.21,
-      "iv": 58,
+      "iv": 59,
       "rocPct": 2.44,
-      "annYield": 31.9,
+      "annYield": 33.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 127.0,
       "prem": 1.66,
       "delta": 0.2,
-      "iv": 52,
+      "iv": 53,
       "rocPct": 1.49,
-      "annYield": 19.5,
+      "annYield": 20.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-03-11",
-    "daysToEarnings": 69,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 68,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 28
   },
   {
@@ -1041,8 +1041,8 @@
     "category": "Top50",
     "mcap": "339B",
     "price": 137.39,
-    "pe": 137.4,
-    "iv": 31,
+    "pe": 138.8,
+    "iv": 32,
     "ivLow": 15,
     "ivHigh": 49,
     "ivSource": "Option Chain",
@@ -1050,11 +1050,11 @@
       "strike": 129.0,
       "prem": 1.31,
       "delta": -0.21,
-      "iv": 31,
+      "iv": 32,
       "rocPct": 1.02,
-      "annYield": 13.2,
+      "annYield": 13.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 148.0,
@@ -1062,14 +1062,14 @@
       "delta": 0.21,
       "iv": 30,
       "rocPct": 0.65,
-      "annYield": 8.4,
+      "annYield": 8.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-02",
-    "daysToEarnings": 32,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 31,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 29
   },
   {
@@ -1089,9 +1089,9 @@
       "delta": -0.19,
       "iv": 35,
       "rocPct": 0.91,
-      "annYield": 11.8,
+      "annYield": 12.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 50.0,
@@ -1099,14 +1099,14 @@
       "delta": 0.22,
       "iv": 31,
       "rocPct": 0.95,
-      "annYield": 12.3,
+      "annYield": 12.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-15",
-    "daysToEarnings": 14,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 13,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 30
   },
   {
@@ -1115,7 +1115,7 @@
     "category": "Top50",
     "mcap": "319B",
     "price": 319.86,
-    "pe": 22.4,
+    "pe": 22.2,
     "iv": 28,
     "ivLow": 16,
     "ivHigh": 38,
@@ -1124,26 +1124,26 @@
       "strike": 300.0,
       "prem": 2.65,
       "delta": -0.18,
-      "iv": 28,
+      "iv": 29,
       "rocPct": 0.88,
-      "annYield": 11.5,
+      "annYield": 11.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 345.0,
       "prem": 1.88,
       "delta": 0.19,
-      "iv": 28,
+      "iv": 29,
       "rocPct": 0.59,
-      "annYield": 7.7,
+      "annYield": 7.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-23",
-    "daysToEarnings": 53,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 52,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 31
   },
   {
@@ -1153,7 +1153,7 @@
     "mcap": "314B",
     "price": 350.1,
     "pe": 20.0,
-    "iv": 43,
+    "iv": 44,
     "ivLow": 18,
     "ivHigh": 84,
     "ivSource": "Option Chain",
@@ -1161,26 +1161,26 @@
       "strike": 320.0,
       "prem": 5.18,
       "delta": -0.2,
-      "iv": 44,
+      "iv": 45,
       "rocPct": 1.62,
-      "annYield": 21.1,
+      "annYield": 21.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 390.0,
       "prem": 3.48,
       "delta": 0.19,
-      "iv": 40,
+      "iv": 41,
       "rocPct": 0.99,
-      "annYield": 13.0,
+      "annYield": 13.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-15",
-    "daysToEarnings": 14,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 13,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 32
   },
   {
@@ -1189,8 +1189,8 @@
     "category": "Top50",
     "mcap": "288B",
     "price": 228.02,
-    "pe": 61.1,
-    "iv": 52,
+    "pe": 59.4,
+    "iv": 53,
     "ivLow": 30,
     "ivHigh": 100,
     "ivSource": "Option Chain",
@@ -1200,24 +1200,24 @@
       "delta": -0.21,
       "iv": 55,
       "rocPct": 2.34,
-      "annYield": 30.5,
+      "annYield": 31.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 260.0,
       "prem": 2.86,
       "delta": 0.19,
-      "iv": 49,
+      "iv": 50,
       "rocPct": 1.25,
-      "annYield": 16.4,
+      "annYield": 17.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-09",
-    "daysToEarnings": 39,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 38,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 33
   },
   {
@@ -1227,7 +1227,7 @@
     "mcap": "286B",
     "price": 183.75,
     "pe": 26.8,
-    "iv": 27,
+    "iv": 28,
     "ivLow": 6,
     "ivHigh": 42,
     "ivSource": "Option Chain",
@@ -1237,24 +1237,24 @@
       "delta": -0.24,
       "iv": 29,
       "rocPct": 1.17,
-      "annYield": 15.3,
+      "annYield": 15.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 195.0,
       "prem": 1.25,
       "delta": 0.22,
-      "iv": 25,
+      "iv": 26,
       "rocPct": 0.68,
-      "annYield": 8.9,
+      "annYield": 9.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-04",
-    "daysToEarnings": 34,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 33,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 34
   },
   {
@@ -1264,19 +1264,19 @@
     "mcap": "280B",
     "price": 207.66,
     "pe": 33.8,
-    "iv": 33,
+    "iv": 34,
     "ivLow": 12,
     "ivHigh": 35,
     "ivSource": "Option Chain",
     "bestCsp": {
       "strike": 190.0,
       "prem": 1.73,
-      "delta": -0.16,
-      "iv": 36,
+      "delta": -0.17,
+      "iv": 37,
       "rocPct": 0.91,
-      "annYield": 11.9,
+      "annYield": 12.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 225.0,
@@ -1284,14 +1284,14 @@
       "delta": 0.19,
       "iv": 31,
       "rocPct": 0.76,
-      "annYield": 9.9,
+      "annYield": 10.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 25,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 24,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 35
   },
   {
@@ -1309,26 +1309,26 @@
       "strike": 670.0,
       "prem": 7.05,
       "delta": -0.21,
-      "iv": 37,
+      "iv": 38,
       "rocPct": 1.05,
-      "annYield": 13.7,
+      "annYield": 14.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 790.0,
       "prem": 4.85,
       "delta": 0.22,
-      "iv": 38,
+      "iv": 39,
       "rocPct": 0.67,
-      "annYield": 8.8,
+      "annYield": 9.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 27,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 26,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 36
   },
   {
@@ -1338,7 +1338,7 @@
     "mcap": "264B",
     "price": 279.22,
     "pe": 23.8,
-    "iv": 45,
+    "iv": 46,
     "ivLow": 13,
     "ivHigh": 111,
     "ivSource": "Option Chain",
@@ -1348,24 +1348,24 @@
       "delta": -0.2,
       "iv": 45,
       "rocPct": 1.71,
-      "annYield": 22.2,
+      "annYield": 23.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 315.0,
       "prem": 3.05,
       "delta": 0.19,
-      "iv": 45,
+      "iv": 46,
       "rocPct": 1.09,
-      "annYield": 14.2,
+      "annYield": 14.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 26,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 25,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 37
   },
   {
@@ -1385,24 +1385,24 @@
       "delta": -0.2,
       "iv": 47,
       "rocPct": 1.58,
-      "annYield": 20.6,
+      "annYield": 21.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 630.0,
       "prem": 5.3,
       "delta": 0.21,
-      "iv": 41,
+      "iv": 42,
       "rocPct": 0.93,
-      "annYield": 12.2,
+      "annYield": 12.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-02",
-    "daysToEarnings": 32,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 31,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 38
   },
   {
@@ -1412,7 +1412,7 @@
     "mcap": "259B",
     "price": 283.62,
     "pe": 36.8,
-    "iv": 53,
+    "iv": 52,
     "ivLow": 17,
     "ivHigh": 87,
     "ivSource": "Option Chain",
@@ -1420,26 +1420,26 @@
       "strike": 255.0,
       "prem": 5.47,
       "delta": -0.2,
-      "iv": 52,
+      "iv": 53,
       "rocPct": 2.15,
-      "annYield": 28.0,
+      "annYield": 29.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 325.0,
       "prem": 2.84,
       "delta": 0.18,
-      "iv": 49,
+      "iv": 50,
       "rocPct": 1.0,
-      "annYield": 13.1,
+      "annYield": 13.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 25,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 24,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 39
   },
   {
@@ -1449,7 +1449,7 @@
     "mcap": "256B",
     "price": 62.34,
     "pe": 18.0,
-    "iv": 53,
+    "iv": 54,
     "ivLow": 15,
     "ivHigh": 59,
     "ivSource": "Option Chain",
@@ -1457,26 +1457,26 @@
       "strike": 56.0,
       "prem": 1.4,
       "delta": -0.22,
-      "iv": 56,
+      "iv": 57,
       "rocPct": 2.5,
-      "annYield": 32.6,
+      "annYield": 33.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 72.0,
-      "prem": 0.83,
-      "delta": 0.18,
-      "iv": 52,
-      "rocPct": 1.33,
-      "annYield": 17.4,
+      "strike": 71.0,
+      "prem": 0.88,
+      "delta": 0.2,
+      "iv": 50,
+      "rocPct": 1.41,
+      "annYield": 19.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-21",
-    "daysToEarnings": 20,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 19,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 40
   },
   {
@@ -1486,7 +1486,7 @@
     "mcap": "256B",
     "price": 163.47,
     "pe": 13.0,
-    "iv": 37,
+    "iv": 38,
     "ivLow": 17,
     "ivHigh": 44,
     "ivSource": "Option Chain",
@@ -1494,11 +1494,11 @@
       "strike": 150.0,
       "prem": 2.03,
       "delta": -0.19,
-      "iv": 40,
+      "iv": 41,
       "rocPct": 1.35,
-      "annYield": 17.6,
+      "annYield": 18.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 180.0,
@@ -1506,14 +1506,14 @@
       "delta": 0.16,
       "iv": 33,
       "rocPct": 0.66,
-      "annYield": 8.6,
+      "annYield": 8.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-14",
-    "daysToEarnings": 13,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 12,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 41
   },
   {
@@ -1522,8 +1522,8 @@
     "category": "Top50",
     "mcap": "234B",
     "price": 78.06,
-    "pe": 10.9,
-    "iv": 33,
+    "pe": 11.0,
+    "iv": 34,
     "ivLow": 17,
     "ivHigh": 45,
     "ivSource": "Option Chain",
@@ -1531,11 +1531,11 @@
       "strike": 72.0,
       "prem": 0.83,
       "delta": -0.19,
-      "iv": 36,
+      "iv": 37,
       "rocPct": 1.15,
-      "annYield": 15.0,
+      "annYield": 15.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 85.0,
@@ -1543,14 +1543,14 @@
       "delta": 0.19,
       "iv": 32,
       "rocPct": 0.76,
-      "annYield": 9.9,
+      "annYield": 10.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-14",
-    "daysToEarnings": 13,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 12,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 42
   },
   {
@@ -1560,7 +1560,7 @@
     "mcap": "230B",
     "price": 797.02,
     "pe": 11.5,
-    "iv": 39,
+    "iv": 40,
     "ivLow": 17,
     "ivHigh": 50,
     "ivSource": "Option Chain",
@@ -1568,11 +1568,11 @@
       "strike": 735.0,
       "prem": 10.15,
       "delta": -0.21,
-      "iv": 40,
+      "iv": 41,
       "rocPct": 1.38,
-      "annYield": 18.0,
+      "annYield": 18.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 875.0,
@@ -1580,14 +1580,14 @@
       "delta": 0.2,
       "iv": 37,
       "rocPct": 0.94,
-      "annYield": 12.2,
+      "annYield": 12.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-19",
-    "daysToEarnings": 18,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 17,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 43
   },
   {
@@ -1602,29 +1602,29 @@
     "ivHigh": 28,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 480.0,
-      "prem": 1.75,
+      "strike": 465.0,
+      "prem": 4.85,
       "delta": -0.19,
-      "iv": 24,
-      "rocPct": 0.36,
-      "annYield": 9.5,
-      "exp": "2027-01-15",
-      "dte": 14
+      "iv": 25,
+      "rocPct": 1.04,
+      "annYield": 7.9,
+      "exp": "2027-02-19",
+      "dte": 48
     },
     "bestCc": {
-      "strike": 520.0,
-      "prem": 1.8,
-      "delta": 0.22,
-      "iv": 25,
-      "rocPct": 0.36,
-      "annYield": 9.4,
-      "exp": "2027-01-15",
-      "dte": 14
+      "strike": 550.0,
+      "prem": 2.9,
+      "delta": 0.19,
+      "iv": 27,
+      "rocPct": 0.58,
+      "annYield": 4.4,
+      "exp": "2027-02-19",
+      "dte": 48
     },
     "earningsDate": "2027-02-04",
-    "daysToEarnings": 34,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 33,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 44
   },
   {
@@ -1644,9 +1644,9 @@
       "delta": -0.19,
       "iv": 26,
       "rocPct": 0.82,
-      "annYield": 10.7,
+      "annYield": 11.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 142.0,
@@ -1654,14 +1654,14 @@
       "delta": 0.18,
       "iv": 24,
       "rocPct": 0.5,
-      "annYield": 6.5,
+      "annYield": 6.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-01",
-    "daysToEarnings": 31,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 30,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 45
   },
   {
@@ -1670,8 +1670,8 @@
     "category": "Top50",
     "mcap": "225B",
     "price": 286.24,
-    "pe": 23.2,
-    "iv": 60,
+    "pe": 22.7,
+    "iv": 61,
     "ivLow": 31,
     "ivHigh": 111,
     "ivSource": "Option Chain",
@@ -1679,26 +1679,26 @@
       "strike": 250.0,
       "prem": 6.12,
       "delta": -0.19,
-      "iv": 63,
+      "iv": 64,
       "rocPct": 2.45,
-      "annYield": 31.9,
+      "annYield": 33.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 335.0,
       "prem": 4.54,
       "delta": 0.19,
-      "iv": 58,
+      "iv": 59,
       "rocPct": 1.59,
-      "annYield": 20.7,
+      "annYield": 21.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-11",
-    "daysToEarnings": 41,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 40,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 46
   },
   {
@@ -1708,7 +1708,7 @@
     "mcap": "215B",
     "price": 172.29,
     "pe": 25.7,
-    "iv": 72,
+    "iv": 73,
     "ivLow": 41,
     "ivHigh": 118,
     "ivSource": "Option Chain",
@@ -1716,26 +1716,26 @@
       "strike": 150.0,
       "prem": 5.22,
       "delta": -0.22,
-      "iv": 75,
+      "iv": 76,
       "rocPct": 3.48,
-      "annYield": 45.4,
+      "annYield": 47.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 210.0,
       "prem": 3.02,
       "delta": 0.18,
-      "iv": 69,
+      "iv": 71,
       "rocPct": 1.75,
-      "annYield": 22.8,
+      "annYield": 23.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 26,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 25,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 47
   },
   {
@@ -1745,7 +1745,7 @@
     "mcap": "212B",
     "price": 51.16,
     "pe": 13.1,
-    "iv": 28,
+    "iv": 29,
     "ivLow": 12,
     "ivHigh": 44,
     "ivSource": "Option Chain",
@@ -1753,11 +1753,11 @@
       "strike": 48.0,
       "prem": 0.51,
       "delta": -0.21,
-      "iv": 32,
+      "iv": 33,
       "rocPct": 1.06,
-      "annYield": 13.9,
+      "annYield": 14.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 54.0,
@@ -1765,14 +1765,14 @@
       "delta": 0.22,
       "iv": 23,
       "rocPct": 0.63,
-      "annYield": 8.2,
+      "annYield": 8.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 27,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 26,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 48
   },
   {
@@ -1792,9 +1792,9 @@
       "delta": -0.19,
       "iv": 22,
       "rocPct": 0.71,
-      "annYield": 9.3,
+      "annYield": 9.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 305.0,
@@ -1802,14 +1802,14 @@
       "delta": 0.19,
       "iv": 21,
       "rocPct": 0.46,
-      "annYield": 6.1,
+      "annYield": 6.3,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-11",
-    "daysToEarnings": 41,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 40,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 49
   },
   {
@@ -1824,29 +1824,29 @@
     "ivHigh": 45,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 280.0,
-      "prem": 3.6,
-      "delta": -0.22,
-      "iv": 34,
-      "rocPct": 1.29,
-      "annYield": 16.8,
+      "strike": 275.0,
+      "prem": 2.86,
+      "delta": -0.18,
+      "iv": 37,
+      "rocPct": 1.04,
+      "annYield": 14.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 325.0,
       "prem": 2.26,
       "delta": 0.2,
-      "iv": 32,
+      "iv": 33,
       "rocPct": 0.76,
-      "annYield": 9.9,
+      "annYield": 10.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-01-29",
-    "daysToEarnings": 28,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17,
+    "daysToEarnings": 27,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18,
     "rank": 50
   },
   {
@@ -1855,36 +1855,36 @@
     "name": "SPDR S&P 500 ETF (標普大盤)",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 729.61,
+    "price": 723.41,
     "pe": 26.5,
-    "iv": 14,
+    "iv": 15,
     "ivLow": 7,
     "ivHigh": 32,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 705.0,
-      "prem": 5.97,
+      "strike": 698.0,
+      "prem": 4.73,
       "delta": -0.2,
-      "iv": 16,
-      "rocPct": 0.85,
-      "annYield": 11.0,
+      "iv": 18,
+      "rocPct": 0.68,
+      "annYield": 9.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 753.0,
-      "prem": 1.33,
+      "strike": 747.0,
+      "prem": 2.42,
       "delta": 0.2,
-      "iv": 12,
-      "rocPct": 0.18,
-      "annYield": 2.4,
+      "iv": 13,
+      "rocPct": 0.33,
+      "annYield": 4.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 52,
@@ -1892,36 +1892,36 @@
     "name": "Invesco QQQ ETF (那斯達克)",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 669.63,
+    "price": 662.52,
     "pe": 33.8,
-    "iv": 20,
+    "iv": 22,
     "ivLow": 12,
     "ivHigh": 48,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 638.0,
-      "prem": 7.5,
+      "strike": 629.0,
+      "prem": 5.86,
       "delta": -0.2,
-      "iv": 23,
-      "rocPct": 1.18,
-      "annYield": 15.3,
+      "iv": 25,
+      "rocPct": 0.93,
+      "annYield": 12.6,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 701.0,
-      "prem": 2.09,
+      "strike": 694.0,
+      "prem": 3.41,
       "delta": 0.2,
-      "iv": 18,
-      "rocPct": 0.31,
-      "annYield": 4.1,
+      "iv": 19,
+      "rocPct": 0.51,
+      "annYield": 7.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 53,
@@ -1929,36 +1929,36 @@
     "name": "iShares 羅素 2000 小型股 ETF",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 262.45,
+    "price": 259.94,
     "pe": 22.0,
-    "iv": 17,
+    "iv": 18,
     "ivLow": 11,
     "ivHigh": 33,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 252.0,
-      "prem": 2.37,
-      "delta": -0.19,
-      "iv": 19,
-      "rocPct": 0.94,
-      "annYield": 12.3,
+      "strike": 249.0,
+      "prem": 1.84,
+      "delta": -0.2,
+      "iv": 21,
+      "rocPct": 0.74,
+      "annYield": 10.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 273.0,
-      "prem": 0.74,
-      "delta": 0.21,
+      "strike": 271.0,
+      "prem": 1.06,
+      "delta": 0.2,
       "iv": 16,
-      "rocPct": 0.28,
-      "annYield": 3.7,
+      "rocPct": 0.41,
+      "annYield": 5.5,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 54,
@@ -1966,36 +1966,36 @@
     "name": "iShares 20年期以上美國公債 ETF",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 79.17,
+    "price": 77.79,
     "pe": 15.0,
-    "iv": 11,
+    "iv": 12,
     "ivLow": 7,
     "ivHigh": 14,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 77.5,
-      "prem": 0.77,
-      "delta": -0.19,
-      "iv": 11,
-      "rocPct": 0.99,
-      "annYield": 13.0,
+      "strike": 76.0,
+      "prem": 0.34,
+      "delta": -0.2,
+      "iv": 12,
+      "rocPct": 0.45,
+      "annYield": 6.0,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 82.0,
-      "prem": 0.12,
-      "delta": 0.21,
-      "iv": 14,
-      "rocPct": 0.15,
-      "annYield": 2.0,
+      "strike": 80.5,
+      "prem": 0.27,
+      "delta": 0.2,
+      "iv": 13,
+      "rocPct": 0.35,
+      "annYield": 4.7,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 55,
@@ -2003,36 +2003,36 @@
     "name": "3倍做多半導體 ETF (教學基準)",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 35.42,
+    "price": 33.7,
     "pe": 38.0,
-    "iv": 143,
+    "iv": 144,
     "ivLow": 75,
     "ivHigh": 320,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 27.0,
-      "prem": 2.45,
-      "delta": -0.19,
-      "iv": 152,
-      "rocPct": 9.07,
-      "annYield": 118.3,
+      "strike": 26.0,
+      "prem": 2.12,
+      "delta": -0.2,
+      "iv": 155,
+      "rocPct": 8.15,
+      "annYield": 110.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 52.0,
-      "prem": 0.95,
-      "delta": 0.2,
-      "iv": 133,
-      "rocPct": 2.68,
-      "annYield": 35.0,
+      "strike": 48.5,
+      "prem": 1.27,
+      "delta": 0.21,
+      "iv": 134,
+      "rocPct": 3.77,
+      "annYield": 50.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 56,
@@ -2040,36 +2040,36 @@
     "name": "3倍做多那斯達克 100 ETF",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 51.82,
+    "price": 50.05,
     "pe": 34.0,
-    "iv": 57,
+    "iv": 61,
     "ivLow": 37,
     "ivHigh": 160,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 45.5,
-      "prem": 1.61,
-      "delta": -0.2,
-      "iv": 64,
-      "rocPct": 3.54,
-      "annYield": 46.1,
+      "strike": 44.0,
+      "prem": 1.34,
+      "delta": -0.21,
+      "iv": 69,
+      "rocPct": 3.05,
+      "annYield": 41.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 59.0,
-      "prem": 0.48,
+      "strike": 58.0,
+      "prem": 0.82,
       "delta": 0.2,
-      "iv": 51,
-      "rocPct": 0.93,
-      "annYield": 12.1,
+      "iv": 58,
+      "rocPct": 1.64,
+      "annYield": 22.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 57,
@@ -2077,36 +2077,36 @@
     "name": "VanEck 半導體 ETF",
     "category": "ETF / 熱門期權",
     "mcap": "ETF",
-    "price": 437.14,
+    "price": 431.04,
     "pe": 35.5,
-    "iv": 46,
+    "iv": 47,
     "ivLow": 25,
     "ivHigh": 94,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 395.0,
-      "prem": 8.65,
-      "delta": -0.21,
+      "strike": 390.0,
+      "prem": 7.47,
+      "delta": -0.2,
       "iv": 50,
-      "rocPct": 2.19,
-      "annYield": 28.5,
+      "rocPct": 1.92,
+      "annYield": 25.9,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
-      "strike": 490.0,
-      "prem": 3.52,
+      "strike": 482.5,
+      "prem": 4.5,
       "delta": 0.19,
-      "iv": 42,
-      "rocPct": 0.81,
-      "annYield": 10.5,
+      "iv": 43,
+      "rocPct": 1.04,
+      "annYield": 14.1,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": null,
     "daysToEarnings": null,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 58,
@@ -2114,36 +2114,36 @@
     "name": "Coinbase Global",
     "category": "ETF / 熱門期權",
     "mcap": "Watchlist",
-    "price": 93.3,
-    "pe": 42.2,
-    "iv": 72,
+    "price": 94.46,
+    "pe": 41.5,
+    "iv": 73,
     "ivLow": 38,
     "ivHigh": 123,
     "ivSource": "Option Chain",
     "bestCsp": {
       "strike": 80.0,
       "prem": 2.14,
-      "delta": -0.19,
-      "iv": 73,
+      "delta": -0.17,
+      "iv": 75,
       "rocPct": 2.68,
-      "annYield": 34.9,
+      "annYield": 36.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 115.0,
       "prem": 1.83,
-      "delta": 0.17,
-      "iv": 72,
-      "rocPct": 1.96,
-      "annYield": 25.6,
+      "delta": 0.19,
+      "iv": 73,
+      "rocPct": 1.94,
+      "annYield": 26.2,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-11",
-    "daysToEarnings": 41,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "daysToEarnings": 40,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   },
   {
     "rank": 59,
@@ -2151,35 +2151,35 @@
     "name": "Strategy (MicroStrategy)",
     "category": "ETF / 熱門期權",
     "mcap": "Watchlist",
-    "price": 62.42,
+    "price": 64.1,
     "pe": 3.7,
-    "iv": 92,
+    "iv": 94,
     "ivLow": 6,
     "ivHigh": 132,
     "ivSource": "Option Chain",
     "bestCsp": {
-      "strike": 50.0,
-      "prem": 1.71,
-      "delta": -0.17,
-      "iv": 101,
-      "rocPct": 3.42,
-      "annYield": 44.6,
+      "strike": 55.0,
+      "prem": 2.92,
+      "delta": -0.24,
+      "iv": 99,
+      "rocPct": 5.31,
+      "annYield": 71.8,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "bestCc": {
       "strike": 80.0,
       "prem": 1.87,
-      "delta": 0.19,
-      "iv": 89,
-      "rocPct": 3.0,
-      "annYield": 39.1,
+      "delta": 0.22,
+      "iv": 91,
+      "rocPct": 2.92,
+      "annYield": 39.4,
       "exp": "2027-01-29",
-      "dte": 28
+      "dte": 27
     },
     "earningsDate": "2027-02-04",
-    "daysToEarnings": 34,
-    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-01 09:57)",
-    "usdTwd": 33.17
+    "daysToEarnings": 33,
+    "updatedAt": "2026-12-31 美股收盤 (同步於 2027-01-02 10:04)",
+    "usdTwd": 33.18
   }
 ]
